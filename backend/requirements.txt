@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+requests
+python-dotenv
+langchain
+langchain-google-genai
+langgraph
+qdrant-client
+# fastembed  # Commented out due to Rust build dependency; system uses fallback
+google-generativeai
+pydantic
+aiofiles
+psutil
